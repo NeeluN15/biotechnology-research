@@ -95,3 +95,14 @@ Interpretations must specify the susceptibility standard used. CLSI and EUCAST t
 
 **Next activity:** Experimental design, variables, controls and reproducibility.
 
+## Figure 1. Kirby–Bauer Disk Diffusion Method
+
+![Kirby-Bauer disk diffusion method](figures/kirby_bauer_method.png)
+
+**Figure 1.** Schematic illustration of the Kirby–Bauer
+disk diffusion method showing antibiotic discs, bacterial
+lawn, Mueller–Hinton agar and zones of inhibition.
+
+*Note: This is an educational illustration, not an
+experimental result.*
+
