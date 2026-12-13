@@ -94,3 +94,4 @@ Interpretations must specify the susceptibility standard used. CLSI and EUCAST t
 **Status:** Learning and theoretical review completed.
 
 **Next activity:** Experimental design, variables, controls and reproducibility.
+
